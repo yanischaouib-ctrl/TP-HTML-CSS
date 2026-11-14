@@ -56,6 +56,17 @@ http://localhost/TP-HTML-CSS/exercice-2/index.html.
 Ce test confirme que ma page est accessible par le serveur local,
 et pas uniquement par ouverture directe du fichier HTML.
 
+## Dépôt GitHub
+
+Adresse de mon dépôt :
+https://github.com/yanischaouib-ctrl/TP-HTML-CSS
+Le dépôt est actuellement privé. L’accès du professeur reste à
+organiser selon les indications de Moodle ou ses instructions.
+
+J’y ai déposé ma première page HTML, mon compte rendu de mise en
+place du serveur local, les quatre captures de fonctionnement
+et mon fichier de suivi des consignes.
+
 ## Aide utilisée
 
 J’ai été accompagné par Perplexity pour les vérifications du serveur
