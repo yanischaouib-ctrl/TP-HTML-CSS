@@ -1,0 +1,114 @@
+/*
+    Auteur : Yanis Chaouib
+    Fichier : style.css
+    Cadre : exercice 3.1 du TP HTML CSS
+    Rôle : mettre en forme ma page consacrée à Minecraft.
+    Aide utilisée : accompagnement de Perplexity.
+*/
+
+/* Apparence générale de la page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef3e8;
+    color: #243024;
+}
+
+/* Couleur des titres */
+h1,
+h2 {
+    color: #2e6b35;
+}
+/* Largeur et espacement de la page */
+body {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* En-tête du site */
+header {
+    background-color: #254d2b;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    color: white;
+}
+
+/* Présentation des sections */
+section {
+    background-color: white;
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Image et légende */
+figure {
+    margin: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figcaption {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #4b554b;
+}
+
+/* Liens */
+a {
+    color: #2e6b35;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* Pied de page */
+footer {
+    margin-top: 30px;
+    text-align: center;
+}
+/* Encadrement du titre et du sous-titre */
+.presentation-site {
+    border: 2px solid #a8d08d;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+/* Mise en valeur du nom du jeu */
+.nom-jeu {
+    color: #c5e8a5;
+}
+/* Image à gauche et texte autour */
+.illustration-flottante {
+    float: left;
+    width: 45%;
+    margin: 0 20px 15px 0;
+}
+
+/* La section englobe aussi son image flottante */
+section::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Sur un petit écran, l'image repasse au-dessus du texte */
+@media (max-width: 600px) {
+    .illustration-flottante {
+        float: none;
+        width: 100%;
+        margin: 0 0 15px;
+    }
+}
