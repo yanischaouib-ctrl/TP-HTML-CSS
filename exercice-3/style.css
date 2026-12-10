@@ -1,16 +1,25 @@
+
 /*
     Auteur : Yanis Chaouib
     Fichier : style.css
-    Cadre : exercice 3.1 du TP HTML CSS
+    Version : 0.2
+    Cadre : exercice 3.1, partie 1 du TP HTML CSS
     Rôle : mettre en forme ma page consacrée à Minecraft.
-    Aide utilisée : accompagnement de Perplexity.
+    Aide utilisée : accompagnement de Perplexity et ChatGPT.
 */
 
-/* Apparence générale de la page */
+/* ========================================
+   1. Apparence générale de la page
+   ======================================== */
+
 body {
     font-family: Arial, sans-serif;
     background-color: #eef3e8;
     color: #243024;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
 }
 
 /* Couleur des titres */
@@ -18,15 +27,11 @@ h1,
 h2 {
     color: #2e6b35;
 }
-/* Largeur et espacement de la page */
-body {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 20px;
-    line-height: 1.6;
-}
 
-/* En-tête du site */
+/* ========================================
+   2. En-tête du site
+   ======================================== */
+
 header {
     background-color: #254d2b;
     padding: 25px;
@@ -39,19 +44,81 @@ header h1 {
     color: white;
 }
 
-/* Présentation des sections */
+/* Encadrement du titre et du sous-titre avec div */
+.presentation-site {
+    border: 2px solid #a8d08d;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+/* Mise en valeur du mot Minecraft avec span */
+.nom-jeu {
+    color: #c5e8a5;
+}
+
+/* ========================================
+   3. Barre de navigation
+   ======================================== */
+
+.navigation {
+    background-color: #254d2b;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Organisation horizontale des liens */
+.navigation ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 10px;
+}
+
+/* Apparence des liens du menu */
+.navigation a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* Changement de couleur au passage de la souris */
+.navigation a:hover {
+    background-color: #3e7845;
+}
+
+/* ========================================
+   4. Présentation des sections
+   ======================================== */
+
 section {
     background-color: white;
     margin-top: 25px;
     padding: 20px;
     border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
 
-/* Image et légende */
+/* Séparation visuelle sous les titres */
+section h2 {
+    border-bottom: 2px solid #a8d08d;
+    padding-bottom: 8px;
+}
+
+/* ========================================
+   5. Images et légendes
+   ======================================== */
+
 figure {
     margin: 0;
 }
 
+/* Adaptation des images à leur conteneur */
 img {
     display: block;
     max-width: 100%;
@@ -59,13 +126,63 @@ img {
     border-radius: 8px;
 }
 
+/* Apparence des légendes */
 figcaption {
     margin-top: 10px;
     font-size: 0.9em;
     color: #4b554b;
 }
 
-/* Liens */
+/* Float : image à gauche et texte autour */
+.illustration-flottante {
+    float: left;
+    width: 45%;
+    margin: 0 20px 15px 0;
+}
+
+/* Clear : la section englobe son image flottante */
+section::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Le château se place sous les éléments flottants */
+.illustration-chateau {
+    clear: both;
+    max-width: 700px;
+    margin: 25px auto 0;
+    text-align: center;
+}
+
+/* Centrage de l'image du château */
+.illustration-chateau img {
+    margin: 0 auto;
+}
+
+/* ========================================
+   6. Vidéo de présentation
+   ======================================== */
+
+/* Centrage du conteneur de la vidéo */
+.conteneur-video {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Adaptation de la vidéo à la largeur disponible */
+video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* ========================================
+   7. Apparence des liens
+   ======================================== */
+
 a {
     color: #2e6b35;
 }
@@ -74,38 +191,45 @@ a:hover {
     text-decoration: none;
 }
 
-/* Pied de page */
+/* ========================================
+   8. Pied de page
+   ======================================== */
+
 footer {
+    background-color: #254d2b;
+    color: white;
     margin-top: 30px;
+    padding: 15px;
+    border-radius: 10px;
     text-align: center;
 }
-/* Encadrement du titre et du sous-titre */
-.presentation-site {
-    border: 2px solid #a8d08d;
-    border-radius: 8px;
-    padding: 15px;
-}
 
-/* Mise en valeur du nom du jeu */
-.nom-jeu {
-    color: #c5e8a5;
-}
-/* Image à gauche et texte autour */
-.illustration-flottante {
-    float: left;
-    width: 45%;
-    margin: 0 20px 15px 0;
-}
+/* ========================================
+   9. Adaptation aux petits écrans
+   ======================================== */
 
-/* La section englobe aussi son image flottante */
-section::after {
-    content: "";
-    display: block;
-    clear: both;
-}
-
-/* Sur un petit écran, l'image repasse au-dessus du texte */
 @media (max-width: 600px) {
+
+    /* Réduction des marges sur smartphone */
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    /* Le menu devient vertical */
+    .navigation ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* L'image repasse au-dessus du texte */
     .illustration-flottante {
         float: none;
         width: 100%;

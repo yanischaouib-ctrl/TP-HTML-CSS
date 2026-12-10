@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minecraft vu par Yanis</title>
+
+    <!-- Métadonnées descriptives -->
+    <meta name="author" content="Yanis Chaouib">
+    <meta name="description"
+          content="Site personnel consacré à Minecraft : mes créations, mes astuces et mes expériences en jeu, avec des captures, une vidéo de présentation et des liens utiles.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Métadonnées Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Minecraft vu par Yanis">
+    <meta property="og:description"
+          content="Site personnel consacré à Minecraft : mes créations, mes astuces et mes expériences en jeu, avec des captures, une vidéo de présentation et des liens utiles.">
+    <meta property="og:locale" content="fr_FR">
+
+    <!-- Métadonnées structurées JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Minecraft vu par Yanis",
+        "description": "Site personnel consacré à Minecraft : mes créations, mes astuces et mes expériences en jeu, avec des captures, une vidéo de présentation et des liens utiles.",
+        "inLanguage": "fr",
+        "author": {
+            "@type": "Person",
+            "name": "Yanis Chaouib"
+        }
+    }
+    </script>
+
+    <!-- Intégration locale du framework Bootstrap 5.3.3 -->
+<link rel="stylesheet" href="bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+    <!--
+        Auteur : Yanis Chaouib
+        Fichier : responsive.html
+        Version : 0.1
+        Cadre : exercice 3.1, partie 2 du TP HTML CSS
+        Rôle : adapter ma page personnelle aux différentes tailles
+        d'écran en utilisant le framework Bootstrap.
+        Aide utilisée : Perplexity pour le travail initial et ChatGPT
+        pour l'adaptation responsive, la mise en forme et les commentaires.
+    -->
+
+    <!-- Le conteneur adapte la largeur du contenu à celle de l'écran -->
+    <div class="container py-4">
+
+        <!-- En-tête : fond vert, texte blanc et centré -->
+        <header class="bg-success text-white text-center rounded-3 p-4 mb-3">
+            <h1 class="fw-bold">Minecraft vu par Yanis</h1>
+            <p class="mb-0">Créations, astuces et expériences.</p>
+        </header>
+
+        <!--
+            Navigation responsive :
+            les liens sont empilés sur les petits écrans
+            et disposés horizontalement à partir des écrans moyens.
+        -->
+        <nav class="bg-dark rounded-3 p-3 mb-4"
+             aria-label="Navigation principale">
+
+            <ul class="nav flex-column flex-md-row flex-wrap justify-content-center text-center gap-2">
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="../index.html">Accueil</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="../exercice-2/index.html">Version HTML</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="index.html">Version CSS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link bg-success text-white rounded"
+                       href="responsive.html" aria-current="page">
+                        Version responsive
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#presentation">Présentation</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#experiences">Expériences</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#video">Vidéo</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#liens">Liens utiles</a>
+                </li>
+
+            </ul>
+        </nav>
+
+        <main>
+
+            <!-- Section 1 : présentation du projet -->
+            <section id="presentation" class="bg-white rounded-3 shadow-sm p-3 p-md-4 mb-4">
+
+                <h2 class="text-success border-bottom pb-2 mb-3">
+                    Présentation du projet
+                </h2>
+
+                <p>
+                    Je m'appelle Yanis Chaouib et je suis étudiant en première
+                    année de licence informatique. Pour ce travail, j'ai choisi
+                    de créer un site personnel consacré à Minecraft.
+                </p>
+
+                <p>
+                    Ce site me permettra de présenter mes expériences dans le jeu
+                    tout en apprenant à construire une page web en HTML.
+                </p>
+
+            </section>
+
+            <!-- Section 2 : ma passion pour Minecraft -->
+            <section id="passion" class="bg-white rounded-3 shadow-sm p-3 p-md-4 mb-4">
+
+                <h2 class="text-success border-bottom pb-2 mb-3">
+                    Pourquoi Minecraft me plaît
+                </h2>
+
+                <p>
+                    Ce que j'apprécie particulièrement dans Minecraft, c'est la
+                    grande liberté de création qu'il me laisse. Son univers et
+                    les différentes façons d'y jouer me donnent envie d'imaginer,
+                    de construire et d'expérimenter. Pour moi, c'est un jeu dans
+                    lequel je peux m'exprimer et donner forme à mes idées.
+                </p>
+
+                <p>
+                    J'aime également sa communauté, notamment le partage
+                    d'astuces et de créations. Les mods et les packs de ressources
+                    occupent aussi une place importante dans mon intérêt pour
+                    le jeu : j'apprécie de pouvoir personnaliser mon expérience
+                    et découvrir d'autres ambiances ou façons de jouer. Cette
+                    diversité renouvelle mon envie d'y revenir.
+                </p>
+
+                <p>
+                    Une expérience personnelle qui illustre cet intérêt est
+                    l'utilisation d'une commande pour obtenir une pioche
+                    personnalisée dans Minecraft. Je souhaitais lui ajouter des
+                    enchantements, c'est-à-dire des propriétés particulières,
+                    pour la rendre plus efficace et plus résistante. J'ai
+                    d'abord demandé une piste à une intelligence artificielle.
+                    À partir de sa proposition, j'ai cherché à comprendre
+                    par moi-même le rôle des différents éléments de la commande,
+                    plutôt que de simplement la recopier. Après l'avoir comprise
+                    et testée dans le jeu, j'ai réussi à obtenir l'objet que je
+                    souhaitais. Cette expérience illustre ce qui me plaît dans
+                    Minecraft : expérimenter, comprendre le fonctionnement des
+                    outils disponibles et les utiliser pour concrétiser mes idées.
+                </p>
+
+            </section>
+
+            <!-- Section 3 : mes expériences dans le jeu -->
+            <section id="experiences" class="bg-white rounded-3 shadow-sm p-3 p-md-4 mb-4">
+
+                <h2 class="text-success border-bottom pb-2 mb-3">
+                    Une expérience dans mon jeu
+                </h2>
+
+                <!--
+                    Grille responsive Bootstrap :
+                    col-12 occupe toute la largeur sur smartphone.
+                    col-md-6 occupe la moitié à partir des écrans moyens.
+                -->
+                <div class="row g-4 align-items-center">
+
+                    <div class="col-12 col-md-6">
+
+                        <figure>
+                            <!-- img-fluid adapte l'image à son conteneur -->
+                            <img
+                                class="img-fluid rounded"
+                                src="images/villageois.png"
+                                alt="Mon personnage fait se reproduire des villageois dans un village de Minecraft"
+                            >
+
+                            <figcaption class="text-muted small mt-2">
+                                Capture de ma partie : je fais se reproduire des villageois
+                                dans un village que j'ai trouvé.
+                            </figcaption>
+                        </figure>
+
+                    </div>
+
+                    <div class="col-12 col-md-6">
+
+                        <p>
+                            Dans Minecraft, les villageois sont des personnages qui vivent dans les villages
+                            et qui proposent des échanges : on leur donne des émeraudes ou des objets,
+                            et ils nous donnent des équipements ou des ressources en retour.
+                            Faire se reproduire des villageois permet donc d'avoir plus de métiers
+                            et plus de possibilités d'échange dans un même village.
+                        </p>
+
+                        <p>
+                            Pour qu'ils se reproduisent, il faut qu'ils aient assez de nourriture
+                            et qu'il y ait des lits libres dans le village. J'ai donc dû
+                            observer le village et vérifier ces conditions avant d'obtenir un bébé villageois.
+                            Cette expérience m'a montré que Minecraft demande de comprendre
+                            les règles du jeu, pas seulement de construire ou de combattre.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Deuxième image centrée et responsive -->
+                <div class="row justify-content-center mt-4">
+
+                    <div class="col-12 col-lg-8">
+
+                        <figure class="text-center">
+
+                            <img
+                                class="img-fluid rounded"
+                                src="images/chateau-minecraft.jpg"
+                                alt="Un château construit dans Minecraft, éclairé pendant la nuit"
+                            >
+
+                            <figcaption class="text-muted small mt-2">
+                                Exemple de construction dans Minecraft : un château éclairé la nuit.
+                                Image de AdultsOnlyMinecraft sur
+                                <a href="https://pixabay.com/illustrations/minecraft-castle-night-illuminated-529455/">Pixabay</a>.
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Section 4 : vidéo de présentation -->
+            <section id="video" class="bg-white rounded-3 shadow-sm p-3 p-md-4 mb-4">
+
+                <h2 class="text-success border-bottom pb-2 mb-3">
+                    Ma présentation en vidéo
+                </h2>
+
+                <!-- La grille limite la largeur de la vidéo sur ordinateur -->
+                <div class="row justify-content-center">
+
+                    <div class="col-12 col-lg-10">
+
+                        <figure>
+
+                            <!-- w-100 adapte la largeur de la vidéo au conteneur -->
+                            <video class="w-100 rounded" controls>
+
+                                <source src="videos/presentation-minecraft.mp4" type="video/mp4">
+
+                                <p>
+                                    Votre navigateur ne peut pas lire cette vidéo.
+                                    <a href="videos/presentation-minecraft.mp4">Télécharger la vidéo</a>.
+                                </p>
+
+                            </video>
+
+                            <figcaption class="text-muted small mt-2">
+
+                                Présentation de mon intérêt pour Minecraft et l'informatique.
+                                Gameplay – <a href="https://www.youtube.com/@Naybr">youtube.com/@Naybr</a>,
+                                vidéo source :
+                                <a href="https://www.youtube.com/watch?v=GPsGyv5zTlM">Copyright Free Gameplay (No Commentary) - Minecraft Survival</a>.
+                                Narration et montage : Yanis Chaouib.
+
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Section 5 : liens externes -->
+            <section id="liens" class="bg-white rounded-3 shadow-sm p-3 p-md-4 mb-4">
+
+                <h2 class="text-success border-bottom pb-2 mb-3">
+                    Pour aller plus loin
+                </h2>
+
+                <!-- list-group permet de présenter les liens sous forme de liste stylée -->
+                <ul class="list-group">
+
+                    <li class="list-group-item">
+                        <a class="link-success"
+                           href="https://www.minecraft.net/fr-fr"
+                           target="_blank" rel="noopener noreferrer">
+                            Le site officiel de Minecraft
+                        </a>
+                    </li>
+
+                    <li class="list-group-item">
+                        <a class="link-success"
+                           href="https://fr.minecraft.wiki/"
+                           target="_blank" rel="noopener noreferrer">
+                            Le wiki Minecraft
+                        </a>, où j'ai cherché les règles de reproduction des villageois.
+                    </li>
+
+                </ul>
+
+            </section>
+
+        </main>
+
+        <!-- Pied de page -->
+        <footer class="bg-dark text-white text-center rounded-3 p-3">
+
+            <p class="mb-0">
+                Site personnel réalisé par Yanis Chaouib dans le cadre du TP HTML CSS.
+            </p>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>
